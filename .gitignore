@@ -1,0 +1,92 @@
+# =========================
+# Global / OS
+# =========================
+.DS_Store
+Thumbs.db
+*.log
+
+# =========================
+# Environment Files (Secrets)
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Python / FastAPI
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# =========================
+# Backend Runtime Data
+# =========================
+
+# Logs
+backend/logs/
+logs/
+
+# Uploaded documents
+backend/data/uploads/
+backend/uploads/
+uploads/
+
+# Dataframe / pickle caches
+backend/data/uploads/dataframe_cache/
+*.pkl
+
+# Vector stores / embeddings
+backend/data/vector_stores/
+backend/vector_store/
+vector_store/
+chroma/
+faiss/
+*.faiss
+index.pkl
+metadata.json
+
+# =========================
+# MongoDB / Local DB Artifacts (if any)
+# =========================
+*.bson
+*.dump
+
+# =========================
+# Node / React / Vite
+# =========================
+frontend/node_modules/
+node_modules/
+
+# Build outputs
+frontend/dist/
+dist/
+
+# Vite cache
+frontend/.vite/
+.vite/
+
+# Logs / debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo

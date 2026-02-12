@@ -1,0 +1,66 @@
+# ================================
+# AI Document Assistant - Backend
+# ================================
+
+# -------- Core API --------
+fastapi
+uvicorn[standard]
+python-multipart
+
+# -------- Pydantic --------
+pydantic
+pydantic-settings
+
+# -------- Database (MongoDB) --------
+motor
+pymongo
+
+# -------- LangChain Ecosystem --------
+langchain
+langchain-core
+langchain-community
+langchain-experimental
+langchain-groq
+langchain-openai
+langchain-huggingface
+langchain-text-splitters    
+
+# -------- Vector Stores --------
+faiss-cpu
+chromadb
+
+# -------- Embeddings --------
+sentence-transformers
+huggingface-hub
+torch
+
+# -------- Document Processing --------
+PyMuPDF
+python-docx
+pandas
+openpyxl
+xlrd
+chardet
+
+# -------- Async & HTTP --------
+aiofiles
+httpx
+
+# -------- Security / File Detection --------
+python-magic-bin ; sys_platform == "win32"
+python-magic ; sys_platform != "win32"
+
+# -------- Logging --------
+python-json-logger
+colorlog
+
+# -------- Testing (Dev only) --------
+pytest
+pytest-asyncio
+pytest-cov
+
+# -------- Formatting & Linting (Dev only) --------
+black
+isort
+flake8
+mypy
